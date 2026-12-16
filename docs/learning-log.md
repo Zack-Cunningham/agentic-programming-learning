@@ -7,15 +7,18 @@
 
 **What I learned:**
 - Created my first GitHub repository.
-- Learned about .gitignore files.
-- Selected the MIT License.
+- Learned about .gitignore files and created one as a Python file
+- Selected the MIT License. This was chosen based on Copilot suggestion as being low barrier, however I don't really understand the choice here. 
 - Created a learning log.
+- Agent lifecycle
+    - Plan, Act, Evaluate repeated cyclically. This is done by the agent where it evaluates a goal and then follows these steps to devise a plan, select tools, solve the problem, and test the results. This can only be accomplished effectively if the problem is well defined, the tests are well defined, etc. A key point in this process is that agents are not working alone. Humans are still responsible for the outputs and must review code changes, ensure the changes are within expected limits, ensure that the agents have appropriate and limited permissions, and that the correct code owners have reviewed the correct parts.
+    - This all needs to be well tracked and auditable to ensure all steps along the way are tracible. 
 
 **Challenges:**
 - None yet.
 
 **Questions:**
-- What is the difference between Git and GitHub?
+- What does the license selection control?
 
 **Next steps:**
 - Install and configure VS Code.

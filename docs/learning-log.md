@@ -27,6 +27,24 @@
 
 ---
 
+### Day 2
+**Date:** 2026-12-17
+
+**What I learned:**
+- None today
+
+**Challenges:**
+- Pausing work today due to access issues. Unclear if they will effect my work here, but I will wait for word of service restoration before continuing. 
+
+**Questions:**
+- 
+
+**Next steps:**
+- Install and configure VS Code.
+- Connect VS Code to GitHub.
+- Practice basic Git commands.
+
+---
 ## Week 2: Python Fundamentals
 
 ### What I learned:

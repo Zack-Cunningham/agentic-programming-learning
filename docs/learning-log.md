@@ -45,6 +45,25 @@
 - Practice basic Git commands.
 
 ---
+### Day 3
+**Date:** 2026-12-18
+
+**What I learned:**
+- How to install extensions in VSCode. 
+- How to get VSCode connected to a git repo
+
+**Challenges:**
+-  
+
+**Questions:**
+- 
+
+**Next steps:**
+- Install and configure VS Code.
+- Connect VS Code to GitHub.
+- Practice basic Git commands.
+
+---
 ## Week 2: Python Fundamentals
 
 ### What I learned:

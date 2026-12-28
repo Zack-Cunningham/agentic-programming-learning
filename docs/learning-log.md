@@ -66,14 +66,15 @@
 ---
 ## Week 2: Python Fundamentals
 
-### What I learned:
+### What I learned: How to use the agents in copilot in the github copilot course. See extra repos here. 
 - 
 
 ### Challenges:
--
+- Day 1: Defining the structure and rules are a problem for me. I don't understand the tasks well enough or the bounds that need to go on them. I need to review this stuff. This is in the learning module directly from Github. Agentic programming still requires the knowledge of the underlying tech. This is something that i don't have in terms of MongoDB, or what the task was really asking/building.
+- The repo has a large file base already because it is partially built. I didn't understand the project well enough. 
 
 ### Next steps:
--
+- 
 
 ---
 

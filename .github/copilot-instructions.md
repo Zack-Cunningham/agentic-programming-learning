@@ -1,0 +1,6 @@
+- Python 3.11+, pytest tests required, 
+- never read outside sample-data, 
+- never use production data, 
+- never change sample inputs without explicit approval, 
+- propose a plan before multi-file changes, and 
+- report commands actually run.

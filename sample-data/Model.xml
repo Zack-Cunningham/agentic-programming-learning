@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Model>
+  <Asset id="A001" type="Road" />
+  <Asset id="A002" type="Bridge" />
+  <Asset id="A003" type="Pipe" />
+  <Asset id="A004" type="Road" />
+  <Asset id="A005" type="Pump" />
+</Model>

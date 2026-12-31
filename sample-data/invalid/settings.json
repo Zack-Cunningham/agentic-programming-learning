@@ -1,0 +1,3 @@
+{
+  "allowed_assettypes": ["Road", "Bridge", "Pipe", "Pump"]
+}
